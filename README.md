@@ -1,68 +1,107 @@
-ATM Java Project
+ATM WITH CUSTOM EXCEPTIONS
 
-About the Project
+Course: OOP with Java (1BCS302)
+Project Type: Micro-Project
+Assigned Statement Number: 59
 
-The ATM Java Project is a simple banking application developed using Java. It allows users to perform basic ATM operations like checking balance and withdrawing money. It uses custom exceptions to handle insufficient funds and invalid amounts. This project helps understand Java programming and exception handling.
+1. Team Member Details
 
-Features
+Name| USN| GitHub Username
+Netravati Doddimani| 2BL25CS066| netraD2206
 
-- Check account balance.
-- Withdraw money.
-- Validate withdrawal amounts.
-- Handle insufficient funds.
-- Display user-friendly error messages.
+2. About the Project
 
-Technologies Used
+The ATM with Custom Exceptions project is a simple banking application developed using Java. It allows users to perform basic ATM operations like checking balance and withdrawing money. It uses custom exceptions to handle insufficient funds and invalid amounts. This project helps understand Java programming and exception handling.
 
-- Java
-- Visual Studio Code
-- Git and GitHub
+3. Problem Statement
 
-Concepts Used
+Develop a simple ATM application using Java that allows users to check their account balance and withdraw money. The application should create and use two custom exceptions: "InsufficientFundsException" and "InvalidAmountException".
 
-- Object-Oriented Programming (OOP)
-- Exception Handling
-- Custom Exceptions
-- "throw" and "throws"
-- "try-catch"
+If a user tries to withdraw more money than the available balance, the program should display an insufficient funds message. If the user enters zero or a negative amount, it should display an invalid amount message.
 
-Custom Exceptions
+4. OOP Concepts Used
 
-1. InsufficientFundsException – Handles withdrawals exceeding the available balance.
-2. InvalidAmountException – Handles zero or negative withdrawal amounts.
+Concept| File / Class| Description
+Classes and Objects| "ATM.java" – ATM class| Used to create an ATM object and perform operations.
+Encapsulation| "ATM.java" – ATM class| The balance variable is private and accessed through methods.
+Custom Exception| "InsufficientFundsException.java"| Handles withdrawals greater than the available balance.
+Custom Exception| "InvalidAmountException.java"| Handles zero or negative withdrawal amounts.
+throw| "ATM.java" – withdraw()| Used to explicitly throw custom exceptions.
+throws| "ATM.java" – withdraw()| Declares the exceptions that may occur in the method.
+try-catch| "ATM.java" – main()| Handles exceptions and displays friendly messages.
 
-Project Structure
+5. Technologies Used
+
+- Programming Language: Java
+- JDK: Java Development Kit
+- IDE: Visual Studio Code
+- Version Control: Git
+- Repository Hosting: GitHub
+
+6. Project Structure
 
 ATM-Java-Project/
 │
-├── ATM.java
-├── InsufficientFundsException.java
-├── InvalidAmountException.java
-└── README.md
+├── src/
+│   ├── ATM.java
+│   ├── InsufficientFundsException.java
+│   └── InvalidAmountException.java
+│
+├── output/
+│   └── Output screenshots
+│
+├── report/
+│   └── Micro-project report PDF
+│
+├── README.md
+└── .gitignore
 
-How to Run the Project
+7. How to Compile and Run
 
-1. Clone or download this repository.
-2. Open the project folder in VS Code.
-3. Compile the Java files:
+Step 1: Open the project folder in the terminal.
 
-javac *.java
+Step 2: Compile the Java files.
 
-4. Run the program:
+javac src/*.java
 
-java ATM
+Step 3: Run the program.
 
-Learning Outcomes
+java -cp src ATM
 
-- Understanding Java exception handling.
-- Creating and using custom exceptions.
-- Using "throw" and "throws".
-- Improving Java programming skills.
+Note: The main class is named "ATM", so the run command uses "ATM".
 
-Author
+8. Sample Input and Expected Output
+
+Example 1: Check Balance
+
+Enter choice: 1
+Balance: Rs. 5000.00
+
+Example 2: Successful Withdrawal
+
+Enter choice: 2
+Enter amount: Rs. 1000
+Withdrawal successful.
+Balance: Rs. 4000.00
+
+Example 3: Insufficient Funds
+
+Enter choice: 2
+Enter amount: Rs. 6000
+Insufficient funds! Not enough balance.
+
+Example 4: Invalid Amount
+
+Enter choice: 2
+Enter amount: Rs. 0
+Invalid amount! Enter amount above zero.
+
+9. Conclusion
+
+This project demonstrates the use of custom exceptions in Java. It helps us understand how to handle invalid inputs and insufficient balance using "throw", "throws" and "try-catch". It also improves our understanding of object-oriented programming concepts such as classes, objects and encapsulation.
+
+10. Author
 
 Netravati Doddimani
-
-Project Type
-
-Java Micro Project – OOP with Java (1BCS302)
+USN: 2BL25CS066
+GitHub: netrad-2206
